@@ -565,7 +565,7 @@ export default function RatesSection() {
         <div className="rv">
           <table className="rtable w-full border-separate border-spacing-0 text-[1rem]">
             <caption className="sr-only">
-              Quayshare rates against the average bank. Column headers sort.
+              Dockshare rates against the average bank. Column headers sort.
             </caption>
             <thead>
               <tr>
@@ -625,7 +625,7 @@ export default function RatesSection() {
                       qSort?.isPrimary ? 'text-ink' : 'text-inherit'
                     }`}
                   >
-                    <span data-editable="home-rates-col-quay">Quayshare</span>
+                    <span data-editable="home-rates-col-quay">Dockshare</span>
                     <SortChevron isPrimary={qSort?.isPrimary} direction={qSort?.shortDir} />
                     {qSort?.prio && (
                       <span className="inline-grid place-items-center min-w-[18px] h-[18px] rounded-[9px] bg-accent-soft text-accent font-mono text-[0.8125rem] leading-none font-medium">

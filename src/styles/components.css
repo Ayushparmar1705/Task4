@@ -234,7 +234,7 @@
   }
 
   .rtable td.c-ours::before {
-    content: "Quayshare ";
+    content: "Dockshare ";
     color: var(--color-text-faint);
     font-family: var(--font-body);
     font-size: 0.875rem;

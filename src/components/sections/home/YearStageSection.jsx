@@ -401,7 +401,7 @@ export default function YearStageSection({ onStageActiveChange }) {
       ctx.font = `600 13px ${monoFont}`
       ctx.fillStyle = theme.accent
       ctx.textAlign = 'center'
-      ctx.fillText('QUAYSHARE CREDIT UNION', bx + bw / 2, QUAY - 82)
+      ctx.fillText('DOCKSHARE CREDIT UNION', bx + bw / 2, QUAY - 82)
       ctx.textAlign = 'start'
       ctx.fillStyle = theme.highlightWarm
       ctx.fillRect(bx + 16, QUAY - 66, 64, 56)
@@ -674,7 +674,7 @@ export default function YearStageSection({ onStageActiveChange }) {
         labelPal,
       )
       drawLabel(
-        'Quayshare, Quay Street',
+        'Dockshare, Quay Street',
         bx + 20,
         btp - 118,
         s,
@@ -1113,7 +1113,7 @@ export default function YearStageSection({ onStageActiveChange }) {
       {/* Exact Phone Mockup matching live site design */}
       <div
         role="group"
-        aria-label="The Quayshare app, as Mara sees it this chapter"
+        aria-label="The Dockshare app, as Mara sees it this chapter"
         className="phone-frame phone-stage absolute z-[3] right-1/2 min-[761px]:right-[clamp(24px,9vw,170px)] top-auto min-[761px]:top-1/2 bottom-[calc(var(--bar-height)+8px)] min-[761px]:bottom-auto -mr-[136px] min-[761px]:mr-0 min-[761px]:-mt-[280px] w-[272px] h-[560px] rounded-[40px] bg-device border border-device-border p-2.5 origin-bottom min-[761px]:origin-center scale-[0.6] min-[761px]:scale-100"
       >
         <div className="relative w-full h-full rounded-[31px] overflow-hidden bg-app-bg text-app-ink">
@@ -1139,7 +1139,7 @@ export default function YearStageSection({ onStageActiveChange }) {
               <span data-editable="home-year-phone-0-date">9 Jan</span>
             </div>
             <div className="flex justify-between items-center font-semibold text-[0.9375rem]">
-              <span data-editable="home-year-phone-0-header">Quayshare</span>
+              <span data-editable="home-year-phone-0-header">Dockshare</span>
               <small
                 data-editable="home-year-phone-0-member"
                 className="font-medium text-[0.8125rem] text-app-muted"

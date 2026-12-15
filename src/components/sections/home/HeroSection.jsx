@@ -180,14 +180,14 @@ export default function HeroSection({ onOpenJoin }) {
     const observer =
       typeof IntersectionObserver !== 'undefined'
         ? new IntersectionObserver(
-            (entries) => {
-              inView = entries[0]?.isIntersecting ?? true
-              if (inView && !document.hidden && !rafId) {
-                rafId = window.requestAnimationFrame(drawFrame)
-              }
-            },
-            { threshold: 0 },
-          )
+          (entries) => {
+            inView = entries[0]?.isIntersecting ?? true
+            if (inView && !document.hidden && !rafId) {
+              rafId = window.requestAnimationFrame(drawFrame)
+            }
+          },
+          { threshold: 0 },
+        )
         : null
 
     size()
@@ -257,7 +257,7 @@ export default function HeroSection({ onOpenJoin }) {
       <div className="relative z-[2] flex-1 grid grid-cols-1 min-[901px]:grid-cols-[minmax(0,1fr)_auto] min-[901px]:grid-rows-[auto_1fr] gap-x-12 content-start pt-[clamp(28px,5.5vh,64px)] pb-[calc(var(--sky-height)+28px)] px-[var(--gutter)]">
         <div className="min-[901px]:row-span-2">
           <p className="font-mono text-[0.875rem] tracking-normal text-muted m-0 mb-[22px]">
-            <span data-editable="home-hero-presents">Quayshare Credit Union presents</span>{' '}
+            <span data-editable="home-hero-presents">Dockshare Credit Union presents</span>{' '}
             <b data-editable="home-hero-presents-accent" className="text-accent font-medium">
               a year at Brinmouth
             </b>
@@ -277,7 +277,7 @@ export default function HeroSection({ onOpenJoin }) {
             data-editable="home-hero-lede"
             className="m-0 mt-6 max-w-[46ch] text-[clamp(1.0625rem,1.3vw,1.1875rem)] leading-[1.6] text-ink/90"
           >
-            Quayshare is the credit union of Brinmouth. 11,204 members, one vote each, no outside
+            Dockshare is the credit union of Brinmouth. 11,204 members, one vote each, no outside
             shareholders. What we make goes back to the people who save and borrow here.
           </p>
 
@@ -408,7 +408,7 @@ export default function HeroSection({ onOpenJoin }) {
             data-fade-delay="2.6"
             data-target-opacity="1"
           >
-            QUAYSHARE
+            DOCKSHARE
           </text>
 
           {/* Lit & unlit outlined windows */}

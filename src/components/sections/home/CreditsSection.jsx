@@ -142,7 +142,7 @@ export default function CreditsSection() {
               data-editable="home-credits-quote1-text"
               className="m-0 mb-[18px] text-[1.1875rem] leading-[1.5] text-ink"
             >
-              &quot;I have mended nets on this quay for forty years. Quayshare is the only bank
+              &quot;I have mended nets on this quay for forty years. Dockshare is the only bank
               that ever asked to see the nets.&quot;
             </blockquote>
             <figcaption className="text-[0.9375rem] leading-[1.6] text-muted">

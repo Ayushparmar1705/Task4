@@ -351,7 +351,7 @@ export default function CalculatorSection() {
                   data-editable="home-calculator-monthly-label"
                   className="block text-[0.9375rem] text-muted"
                 >
-                  a month with Quayshare
+                  a month with Dockshare
                 </span>
               </div>
 
@@ -412,7 +412,7 @@ export default function CalculatorSection() {
               <div className="flex gap-5 text-[0.875rem] text-muted">
                 <span>
                   <i className="inline-block w-[18px] h-[2px] align-middle mr-2 bg-accent" aria-hidden="true" />
-                  <span data-editable="home-calculator-chart-legend-quay">Interest paid, Quayshare</span>
+                  <span data-editable="home-calculator-chart-legend-quay">Interest paid, Dockshare</span>
                 </span>
                 <span>
                   <i className="inline-block w-[18px] h-[2px] align-middle mr-2 bg-secondary" aria-hidden="true" />
@@ -426,7 +426,7 @@ export default function CalculatorSection() {
                 viewBox={`0 0 ${chart.W} ${chart.H}`}
                 className="w-full h-[200px] block"
                 role="img"
-                aria-label="Cumulative interest over the loan, Quayshare against the average bank"
+                aria-label="Cumulative interest over the loan, Dockshare against the average bank"
               >
                 <g>
                   {chart.gridLines.map((line) => (

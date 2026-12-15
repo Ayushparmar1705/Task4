@@ -1,0 +1,216 @@
+@import "tailwindcss";
+
+:root {
+  /* Core dark cinema & harbour surfaces */
+  --color-background: #090c10;
+  --color-surface: #0e1318;
+  --color-surface-elevated: #151c23;
+  --color-surface-deep: #050709;
+  --color-surface-letterbox: #020304;
+  --color-surface-header: rgba(2, 3, 4, 0.86);
+  --color-overlay-backdrop: rgba(2, 3, 4, 0.78);
+  --color-overlay-caption: rgba(3, 5, 8, 0.72);
+  --color-overlay-vignette: rgba(0, 0, 0, 0.62);
+  --color-overlay-strong: rgba(0, 0, 0, 0.9);
+  --color-shadow: rgba(0, 0, 0, 0.7);
+
+  /* Device frame surfaces */
+  --color-device: #0a0d11;
+  --color-device-border: #2b333c;
+  --color-device-rim: #11161b;
+
+  /* Borders & interactive surfaces */
+  --color-border: #232c35;
+  --color-border-strong: #33404b;
+  --color-hover: rgba(255, 255, 255, 0.02);
+  --color-hover-strong: rgba(255, 255, 255, 0.04);
+
+  /* Typography colors */
+  --color-text: #f1e6d2;
+  --color-text-muted: #b0a897;
+  --color-text-faint: #8e887c;
+
+  /* Primary sodium accent & semantic data palette */
+  --color-accent: #f0a43a;
+  --color-accent-hover: #f6b556;
+  --color-on-accent: #170e03;
+  --color-accent-soft: rgba(240, 164, 58, 0.12);
+  --color-accent-faint: rgba(240, 164, 58, 0.05);
+  --color-accent-border: rgba(240, 164, 58, 0.5);
+  --color-accent-glow: rgba(240, 164, 58, 0.22);
+  --color-accent-glow-subtle: rgba(240, 164, 58, 0.2);
+
+  --color-secondary: #7fa3ae;
+  --color-secondary-soft: rgba(127, 163, 174, 0.14);
+  --color-highlight-warm: #f6c77a;
+  --color-highlight-coral: #e3725a;
+  --color-ring-track: #1c242c;
+  --color-ring-dot-off: #2a333d;
+
+  /* Status & feedback */
+  --color-success: #9fd3a8;
+  --color-success-soft: rgba(159, 211, 168, 0.12);
+  --color-success-ring: rgba(159, 211, 168, 0.6);
+  --color-warning: #f2a48a;
+  --color-warning-soft: rgba(242, 164, 138, 0.12);
+  --color-error: #f2a48a;
+
+  /* In-phone member banking app palette */
+  --color-app-bg: #f4ecdd;
+  --color-app-surface: #fffbf3;
+  --color-app-text: #17191c;
+  --color-app-muted: #5a5650;
+  --color-app-border: #e3d8c4;
+  --color-app-accent: #9a5208;
+  --color-app-bar-muted: #8a8378;
+  --color-app-ok-bg: #ddebdd;
+  --color-app-ok-text: #1f5a2e;
+  --color-app-amber-bg: #f7e2c2;
+  --color-app-amber-text: #7a4106;
+
+  /* Skyline & scene illumination palette */
+  --color-skyline-stroke: #e8d6b6;
+  --color-sky-top: #040608;
+  --color-sky-bottom: #0d151e;
+  --color-water-top: #0b1219;
+  --color-water-bottom: #05080b;
+  --color-scene-hill: #070b10;
+  --color-scene-building: #0e1319;
+  --color-scene-building-edge: #1e2730;
+  --color-scene-window-off: #151d26;
+  --color-scene-branch: #10161d;
+  --color-scene-viaduct: #0d1218;
+  --color-scene-arch-dark: #070a0e;
+  --color-scene-hall: #111820;
+  --color-scene-hall-window-off: #16202a;
+  --color-scene-hall-door-off: #0b0f14;
+  --color-scene-quay: #0a0e14;
+  --color-scene-quay-line: #2a343f;
+  --color-scene-lamp-post: #3b4652;
+  --color-scene-lamp-off: #2b343e;
+  --color-scene-boat: #0c1117;
+  --color-scene-sign-bg: #24180a;
+  --color-scene-door-warm: #ffd9a0;
+  --color-scene-viaduct-body: #1b1716;
+  --color-scene-viaduct-cap: #231d1b;
+  --color-scene-moon: #e9dfcb;
+
+  /* Typography stacks */
+  --font-display: "Sofia Sans Extra Condensed", "Arial Narrow", sans-serif;
+  --font-body: "Albert Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "Azeret Mono", ui-monospace, Menlo, monospace;
+
+  /* Motion & layout geometry */
+  --ease-out: cubic-bezier(0.22, 0.8, 0.2, 1);
+  --ease-slow: cubic-bezier(0.16, 1, 0.3, 1);
+  --bar-height: 64px;
+  --gutter: 56px;
+  --sky-height: clamp(150px, 27svh, 250px);
+  --lb-extra: 0px;
+}
+
+@media (max-width: 1100px) {
+  :root {
+    --gutter: 32px;
+  }
+}
+
+@media (max-width: 760px) {
+  :root {
+    --gutter: 16px;
+    --sky-height: 150px;
+  }
+}
+
+@theme inline {
+  --color-bg: var(--color-background);
+  --color-surface: var(--color-surface);
+  --color-surface-elevated: var(--color-surface-elevated);
+  --color-surface-deep: var(--color-surface-deep);
+  --color-letterbox: var(--color-surface-letterbox);
+  --color-header: var(--color-surface-header);
+  --color-device: var(--color-device);
+  --color-device-border: var(--color-device-border);
+  --color-device-rim: var(--color-device-rim);
+  --color-line: var(--color-border);
+  --color-line-strong: var(--color-border-strong);
+  --color-ink: var(--color-text);
+  --color-muted: var(--color-text-muted);
+  --color-faint: var(--color-text-faint);
+  --color-accent: var(--color-accent);
+  --color-accent-hover: var(--color-accent-hover);
+  --color-on-accent: var(--color-on-accent);
+  --color-accent-soft: var(--color-accent-soft);
+  --color-accent-faint: var(--color-accent-faint);
+  --color-accent-border: var(--color-accent-border);
+  --color-secondary: var(--color-secondary);
+  --color-secondary-soft: var(--color-secondary-soft);
+  --color-highlight-warm: var(--color-highlight-warm);
+  --color-highlight-coral: var(--color-highlight-coral);
+  --color-success: var(--color-success);
+  --color-success-soft: var(--color-success-soft);
+  --color-warning: var(--color-warning);
+  --color-warning-soft: var(--color-warning-soft);
+  --color-app-bg: var(--color-app-bg);
+  --color-app-surface: var(--color-app-surface);
+  --color-app-ink: var(--color-app-text);
+  --color-app-muted: var(--color-app-muted);
+  --color-app-border: var(--color-app-border);
+  --color-app-accent: var(--color-app-accent);
+  --color-app-bar-muted: var(--color-app-bar-muted);
+  --color-app-ok-bg: var(--color-app-ok-bg);
+  --color-app-ok-ink: var(--color-app-ok-text);
+  --color-app-amber-bg: var(--color-app-amber-bg);
+  --color-app-amber-ink: var(--color-app-amber-text);
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+@layer base {
+  html {
+    min-width: 320px;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+    background-color: var(--color-background);
+    color: var(--color-text);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    min-width: 320px;
+    margin: 0;
+    overflow-x: clip;
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    font-weight: 400;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+}

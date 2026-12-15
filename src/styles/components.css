@@ -1,0 +1,270 @@
+@keyframes grainShift {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  20% {
+    transform: translate(-3%, 2%);
+  }
+  40% {
+    transform: translate(2%, -4%);
+  }
+  60% {
+    transform: translate(-4%, -1%);
+  }
+  80% {
+    transform: translate(3%, 3%);
+  }
+}
+
+.film-grain {
+  animation: grainShift 1.1s steps(6) infinite;
+}
+
+.film-vignette {
+  background: radial-gradient(
+    130% 95% at 50% 50%,
+    transparent 58%,
+    var(--color-overlay-vignette) 100%
+  );
+}
+
+/* Selection-safe editable background image layering */
+.editable-bg-shell {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.editable-bg-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.editable-bg-shade {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.editable-bg-content {
+  position: relative;
+  pointer-events: none;
+}
+
+.editable-bg-content :is([data-editable], a, button, input, textarea, select, label) {
+  pointer-events: auto;
+}
+
+/* Scroll reveal helper */
+.rv {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.8s var(--ease-out),
+    transform 0.8s var(--ease-out);
+}
+
+.rv.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Custom range slider using semantic accent */
+.range-slider {
+  accent-color: var(--color-accent);
+}
+
+/* Native dialog styling & backdrop */
+.membership-dialog {
+  color-scheme: dark;
+}
+
+.membership-dialog::backdrop {
+  background: var(--color-overlay-backdrop);
+  backdrop-filter: blur(4px);
+}
+
+.membership-dialog button {
+  transition:
+    background-color 0.25s var(--ease-out),
+    border-color 0.25s var(--ease-out),
+    color 0.25s var(--ease-out),
+    transform 0.25s var(--ease-out);
+}
+
+.membership-dialog button[type='submit']:hover {
+  background-color: var(--color-accent-hover);
+  border-color: var(--color-accent);
+}
+
+.membership-dialog #dlgX:hover,
+.membership-dialog #dlgDone:hover {
+  border-color: var(--color-accent-border);
+}
+
+.membership-dialog button:active {
+  transform: translateY(1px);
+}
+
+/* Stage caption bottom-left scrim */
+.stage-cap-scrim {
+  background: radial-gradient(
+    ellipse 90% 80% at 15% 85%,
+    var(--color-overlay-caption) 0%,
+    transparent 74%
+  );
+}
+
+/* Join radial glow */
+.join-glow {
+  position: absolute;
+  left: 50%;
+  top: -30%;
+  width: 900px;
+  height: 900px;
+  margin-left: -450px;
+  background: radial-gradient(
+    closest-side,
+    var(--color-accent-glow-subtle),
+    var(--color-accent-faint) 55%,
+    transparent
+  );
+  pointer-events: none;
+}
+
+#join button {
+  transition:
+    background-color 0.25s var(--ease-out),
+    border-color 0.25s var(--ease-out),
+    color 0.25s var(--ease-out),
+    transform 0.25s var(--ease-out);
+}
+
+#join button:hover {
+  background-color: var(--color-accent-hover);
+  border-color: var(--color-accent);
+}
+
+#join button:active {
+  transform: translateY(1px);
+}
+
+/* Credits vertical fade */
+.credits-surface {
+  background: linear-gradient(
+    var(--color-background),
+    var(--color-surface-deep) 30%,
+    var(--color-surface-deep) 70%,
+    var(--color-background)
+  );
+}
+
+/* Phone device rim shadow */
+.phone-frame {
+  box-shadow:
+    0 0 0 7px var(--color-device-rim),
+    0 40px 80px -20px var(--color-overlay-strong);
+}
+
+/* Rate sheet mobile card table layout */
+@media (max-width: 760px) {
+  .rtable thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .rtable,
+  .rtable tbody {
+    display: block;
+  }
+
+  .rtable tbody tr {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "prod kind"
+      "ours avg"
+      "fav fav";
+    gap: 8px;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .rtable td {
+    height: auto;
+    padding: 0;
+    border: 0;
+  }
+
+  .rtable td.c-prod {
+    grid-area: prod;
+  }
+
+  .rtable td.c-kind {
+    grid-area: kind;
+    text-align: right;
+  }
+
+  .rtable td.c-ours {
+    grid-area: ours;
+    text-align: left;
+  }
+
+  .rtable td.c-avg {
+    grid-area: avg;
+  }
+
+  .rtable td.c-fav {
+    grid-area: fav;
+    text-align: left;
+  }
+
+  .rtable td.c-avg::before {
+    content: "Average bank ";
+    color: var(--color-text-faint);
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+  }
+
+  .rtable td.c-ours::before {
+    content: "Quayshare ";
+    color: var(--color-text-faint);
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+  }
+
+  .rtable .bar-in {
+    margin-left: 0;
+  }
+}
+
+/* Accounts and Join reveal timing and reduced-motion override */
+#accounts .rv,
+#join .rv {
+  transition:
+    opacity 0.9s var(--ease-slow),
+    transform 0.9s var(--ease-slow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #accounts .rv,
+  #join .rv {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  #accounts button,
+  #accounts li,
+  #join button,
+  .membership-dialog button {
+    transition: none;
+  }
+}

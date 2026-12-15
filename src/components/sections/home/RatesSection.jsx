@@ -22,7 +22,7 @@ function SortChevron({ isPrimary, direction }) {
       viewBox="0 0 10 10"
       className={`w-[10px] h-[10px] transition-[transform,opacity] duration-200 ease-[var(--ease-out)] ${
         isPrimary ? 'opacity-100 text-accent' : 'opacity-35'
-      } ${isPrimary && direction === 'desc' ? 'rotate-180' : ''}`}
+      } ${isPrimary && direction === 'desc' ? '[transform:rotate(180deg)]' : ''}`}
     >
       <path d="M2 3.5 5 7l3-3.5z" fill="currentColor" />
     </svg>
@@ -86,7 +86,7 @@ export default function RatesSection() {
           <b data-editable="home-rates-r1-name" className="block font-medium text-ink">
             Everyday overdraft
           </b>
-          <small data-editable="home-rates-r1-sub" className="block text-faint text-[0.875rem]">
+          <small data-editable="home-rates-r1-sub" className="text-faint text-[0.875rem]">
             Arranged, up to £500
           </small>
         </td>
@@ -121,7 +121,7 @@ export default function RatesSection() {
           <b data-editable="home-rates-r2-name" className="block font-medium text-ink">
             Small loan
           </b>
-          <small data-editable="home-rates-r2-sub" className="block text-faint text-[0.875rem]">
+          <small data-editable="home-rates-r2-sub" className="text-faint text-[0.875rem]">
             £100 to £1,000, 12 months
           </small>
         </td>
@@ -156,7 +156,7 @@ export default function RatesSection() {
           <b data-editable="home-rates-r3-name" className="block font-medium text-ink">
             Members&apos; credit card
           </b>
-          <small data-editable="home-rates-r3-sub" className="block text-faint text-[0.875rem]">
+          <small data-editable="home-rates-r3-sub" className="text-faint text-[0.875rem]">
             No annual fee
           </small>
         </td>
@@ -191,7 +191,7 @@ export default function RatesSection() {
           <b data-editable="home-rates-r4-name" className="block font-medium text-ink">
             Boat and workshop loan
           </b>
-          <small data-editable="home-rates-r4-sub" className="block text-faint text-[0.875rem]">
+          <small data-editable="home-rates-r4-sub" className="text-faint text-[0.875rem]">
             £2,000 to £40,000
           </small>
         </td>
@@ -226,7 +226,7 @@ export default function RatesSection() {
           <b data-editable="home-rates-r5-name" className="block font-medium text-ink">
             Personal loan
           </b>
-          <small data-editable="home-rates-r5-sub" className="block text-faint text-[0.875rem]">
+          <small data-editable="home-rates-r5-sub" className="text-faint text-[0.875rem]">
             £1,000 to £15,000
           </small>
         </td>
@@ -261,7 +261,7 @@ export default function RatesSection() {
           <b data-editable="home-rates-r6-name" className="block font-medium text-ink">
             Car or van loan
           </b>
-          <small data-editable="home-rates-r6-sub" className="block text-faint text-[0.875rem]">
+          <small data-editable="home-rates-r6-sub" className="text-faint text-[0.875rem]">
             New or used
           </small>
         </td>
@@ -296,7 +296,7 @@ export default function RatesSection() {
           <b data-editable="home-rates-r7-name" className="block font-medium text-ink">
             Home improvement loan
           </b>
-          <small data-editable="home-rates-r7-sub" className="block text-faint text-[0.875rem]">
+          <small data-editable="home-rates-r7-sub" className="text-faint text-[0.875rem]">
             £1,000 to £25,000
           </small>
         </td>
@@ -331,7 +331,7 @@ export default function RatesSection() {
           <b data-editable="home-rates-r8-name" className="block font-medium text-ink">
             Junior saver
           </b>
-          <small data-editable="home-rates-r8-sub" className="block text-faint text-[0.875rem]">
+          <small data-editable="home-rates-r8-sub" className="text-faint text-[0.875rem]">
             Up to age 16
           </small>
         </td>
@@ -366,7 +366,7 @@ export default function RatesSection() {
           <b data-editable="home-rates-r9-name" className="block font-medium text-ink">
             Christmas club
           </b>
-          <small data-editable="home-rates-r9-sub" className="block text-faint text-[0.875rem]">
+          <small data-editable="home-rates-r9-sub" className="text-faint text-[0.875rem]">
             Pay in monthly, paid out 1 December
           </small>
         </td>
@@ -401,7 +401,7 @@ export default function RatesSection() {
           <b data-editable="home-rates-r10-name" className="block font-medium text-ink">
             Harbour saver
           </b>
-          <small data-editable="home-rates-r10-sub" className="block text-faint text-[0.875rem]">
+          <small data-editable="home-rates-r10-sub" className="text-faint text-[0.875rem]">
             90 days notice
           </small>
         </td>
@@ -436,7 +436,7 @@ export default function RatesSection() {
           <b data-editable="home-rates-r11-name" className="block font-medium text-ink">
             Instant share account
           </b>
-          <small data-editable="home-rates-r11-sub" className="block text-faint text-[0.875rem]">
+          <small data-editable="home-rates-r11-sub" className="text-faint text-[0.875rem]">
             Dividend paid for 2026
           </small>
         </td>
